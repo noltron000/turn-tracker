@@ -1,3 +1,5 @@
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
+
 # Turn Tracker
 > Hello! Welcome to my turn tracking project.
 > Originally, I was making a game system and had to add a turn-tracking mechanic.
