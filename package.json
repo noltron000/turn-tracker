@@ -1,7 +1,5 @@
 {
 	"name": "@noltron000/turn-tracker",
-	"private": false,
-	"license": "MIT",
 	"version": "0.0.2",
 	"description": "An advanced turn-tracker class. It is useful for games in particular, but has a wide variety of other applications.",
 	"keywords": [
@@ -16,6 +14,8 @@
 		"rounds",
 		"round tracker"
 	],
+	"private": false,
+	"license": "MIT",
 	"homepage": "https://github.com/noltron000/turn-tracker#readme",
 	"repository": {
 		"type": "git",
@@ -39,7 +39,10 @@
 	],
 	"type": "module",
 	"main": "./build/index.mjs",
-	"files": ["build"],
+	"exports": {
+		"types": "./build/index.d.mts",
+		"import": "./build/index.mjs"
+	},
 	"imports": {
 		"#*": {
 			"development": "./source/*/index.mts",
@@ -54,10 +57,9 @@
 			"default": "./build/*.d.mts"
 		}
 	},
-	"exports": {
-		"types": "./build/index.d.mts",
-		"import": "./build/index.mjs"
-	},
+	"files": [
+		"build"
+	],
 	"scripts": {
 		"start": "node --conditions=development --import=tsx ./source/index.mts",
 		"typecheck": "tsc --noEmit",
